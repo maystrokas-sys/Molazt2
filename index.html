@@ -1,0 +1,1028 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الملاحظات</title>
+  <meta name="theme-color" content="#0a0a0a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="الملاحظات" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='28' fill='%23161618'/%3E%3Crect x='14' y='18' width='92' height='84' rx='16' fill='%23f5f5f7'/%3E%3Crect x='14' y='18' width='92' height='24' rx='16' fill='%23d4a359'/%3E%3Crect x='14' y='30' width='92' height='12' fill='%23d4a359'/%3E%3Cline x1='30' y1='60' x2='90' y2='60' stroke='%232c2c30' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='30' y1='76' x2='76' y2='76' stroke='%232c2c30' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' fill='%23161618'/%3E%3Crect x='24' y='28' width='132' height='124' rx='22' fill='%23f5f5f7'/%3E%3Crect x='24' y='28' width='132' height='36' rx='22' fill='%23d4a359'/%3E%3Crect x='24' y='46' width='132' height='18' fill='%23d4a359'/%3E%3Cline x1='46' y1='90' x2='134' y2='90' stroke='%232c2c30' stroke-width='8' stroke-linecap='round'/%3E%3Cline x1='46' y1='116' x2='112' y2='116' stroke='%232c2c30' stroke-width='8' stroke-linecap='round'/%3E%3Cline x1='46' y1='138' x2='92' y2='138' stroke='%2394a3b8' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA%22%2C%22short_name%22%3A%22%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA%22%2C%22start_url%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%230a0a0a%22%2C%22theme_color%22%3A%22%230a0a0a%22%2C%22dir%22%3A%22rtl%22%2C%22lang%22%3A%22ar%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520180%2520180'%253E%253Crect%2520width%3D'180'%2520height%3D'180'%2520rx%3D'36'%2520fill%3D'%2523161618'%2F%253E%253Crect%2520x%3D'24'%2520y%3D'28'%2520width%3D'132'%2520height%3D'124'%2520rx%3D'22'%2520fill%3D'%2523f5f5f7'%2F%253E%253Crect%2520x%3D'24'%2520y%3D'28'%2520width%3D'132'%2520height%3D'36'%2520rx%3D'22'%2520fill%3D'%2523d4a359'%2F%253E%253Crect%2520x%3D'24'%2520y%3D'46'%2520width%3D'132'%2520height%3D'18'%2520fill%3D'%2523d4a359'%2F%253E%253Cline%2520x1%3D'46'%2520y1%3D'90'%2520x2%3D'134'%2520y2%3D'90'%2520stroke%3D'%25232c2c30'%2520stroke-width%3D'8'%2520stroke-linecap%3D'round'%2F%253E%253Cline%2520x1%3D'46'%2520y1%3D'116'%2520x2%3D'112'%2520y2%3D'116'%2520stroke%3D'%25232c2c30'%2520stroke-width%3D'8'%2520stroke-linecap%3D'round'%2F%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22180x180%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&display=swap');
+    :root {
+      --bg: #0a0a0a;
+      --surface: #161618;
+      --surface-2: #202024;
+      --border: #2c2c30;
+      --text: #f5f5f7;
+      --muted: #8e8e93;
+      --accent: #d4a359;
+      --done-blue: #3b82f6;
+    }
+    * {
+      box-sizing: border-box;
+      font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      transition: background 0.25s ease;
+    }
+    body.editor-mode {
+      background: radial-gradient(circle at top, #152232 0%, #0b0f17 65%);
+    }
+    input, textarea, select {
+      outline: none;
+    }
+    input:focus, textarea:focus, select:focus {
+      border-color: var(--accent);
+    }
+    .color-swatch.active {
+      outline: 2px solid #ffffff;
+      outline-offset: 2px;
+      transform: scale(1.08);
+    }
+    .emoji-btn.active {
+      background: rgba(212, 163, 89, 0.22);
+      border-color: var(--accent);
+    }
+    .wrap-anywhere {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+  </style>
+</head>
+<body class="p-4 sm:p-6">
+  <div class="max-w-2xl mx-auto">
+
+    <!-- الشاشة الأولى: المجلدات فقط -->
+    <section id="foldersView" class="space-y-4">
+      <header class="flex items-center justify-between pb-4 border-b border-[var(--border)]">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-2xl bg-[var(--surface)] border border-[var(--border)] p-1.5 shadow-inner flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg viewBox="0 0 120 120" class="w-full h-full rounded-xl overflow-hidden">
+              <rect width="120" height="120" rx="22" fill="#f5f5f7" />
+              <rect x="0" y="0" width="120" height="34" fill="#d4a359" />
+              <line x1="22" y1="58" x2="98" y2="58" stroke="#1e293b" stroke-width="7" stroke-linecap="round" />
+              <line x1="22" y1="80" x2="82" y2="80" stroke="#1e293b" stroke-width="7" stroke-linecap="round" />
+              <line x1="22" y1="100" x2="64" y2="100" stroke="#94a3b8" stroke-width="6" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div>
+            <h1 class="text-2xl font-extrabold text-white leading-tight">الملاحظات</h1>
+            <p class="text-xs text-[var(--muted)] mt-0.5">أضف مجلداً واضغط عليه لكتابة الملاحظات</p>
+            <div class="inline-flex items-center gap-1.5 mt-1 text-[11px] font-bold text-[var(--muted)]">
+              <span id="syncDot" class="w-2 h-2 rounded-full bg-amber-400"></span>
+              <span id="syncStatus">محلي</span>
+            </div>
+          </div>
+        </div>
+        <button id="btnToggleNewFolder" type="button" class="bg-[var(--accent)] text-black font-extrabold text-xs px-4 py-2.5 rounded-xl">
+          + مجلد جديد
+        </button>
+      </header>
+
+      <!-- مربع إضافة مجلد جديد -->
+      <div id="newFolderBox" class="hidden bg-[var(--surface)] border border-[var(--border)] rounded-2xl p-3.5 space-y-2.5">
+        <input id="newFolderInput" type="text" placeholder="اسم المجلد الجديد..." class="w-full bg-[var(--bg)] border border-[var(--border)] rounded-xl px-3.5 py-2.5 text-sm font-bold text-white" />
+        <div class="flex gap-2">
+          <button id="btnAddFolder" type="button" class="flex-1 bg-[var(--accent)] text-black font-extrabold text-xs py-2.5 rounded-xl">إضافة</button>
+          <button id="btnCancelFolder" type="button" class="flex-1 bg-[var(--surface-2)] text-[var(--muted)] font-bold text-xs py-2.5 rounded-xl">إلغاء</button>
+        </div>
+      </div>
+
+      <!-- قائمة المجلدات -->
+      <div id="foldersList" class="space-y-2.5"></div>
+    </section>
+
+    <!-- الشاشة الثانية: داخل المجلد (المهام الحالية) -->
+    <section id="folderDetailView" class="hidden space-y-4">
+      <header id="folderHeader" class="flex flex-col gap-3 pb-3.5 border-b-2 border-[var(--accent)] bg-[#142030] rounded-2xl px-3.5 py-3 shadow-md">
+        <div class="flex items-center justify-between gap-2">
+          <button id="btnBackToFolders" type="button" class="bg-[#0b111a] border border-slate-600/60 text-white text-xs font-bold px-3 py-2 rounded-xl hover:bg-slate-800 shrink-0">
+            ← المجلدات
+          </button>
+          <button id="btnOpenDoneView" type="button" class="bg-blue-500/15 border border-blue-400/50 text-blue-300 text-xs font-extrabold px-3 py-2 rounded-xl hover:bg-blue-500/25 shrink-0">
+            المنجز (<span id="doneCountBadge">0</span>)
+          </button>
+        </div>
+        <div class="flex items-start gap-2.5 min-w-0">
+          <span id="activeFolderEmoji" class="text-xl shrink-0 mt-0.5">📁</span>
+          <div class="min-w-0 flex-1">
+            <div class="text-[10px] font-extrabold text-[var(--accent)]">ملاحظات المجلد</div>
+            <h1 id="activeFolderTitle" class="text-base sm:text-xl font-extrabold text-white leading-snug wrap-anywhere">اسم المجلد</h1>
+          </div>
+        </div>
+      </header>
+
+      <!-- زر إظهار صندوق إضافة ملاحظة -->
+      <div class="flex items-center gap-2">
+        <button id="btnToggleNoteBox" type="button" class="flex-1 bg-[var(--accent)] hover:opacity-90 text-black font-extrabold py-3 px-4 rounded-2xl text-sm shadow-lg transition flex items-center justify-center gap-2">
+          <span>+ إضافة ملاحظة</span>
+        </button>
+      </div>
+
+      <!-- صندوق كتابة ملاحظة (مخفي افتراضياً حتى يضغط المستخدم على الزر) -->
+      <div id="noteComposerBox" class="hidden bg-[#182638] border-r-4 border-r-[var(--accent)] border border-slate-600/50 rounded-2xl p-4 space-y-2.5 shadow-xl">
+        <div class="flex items-center justify-between text-[11px] font-bold text-slate-300">
+          <span>اكتب ملاحظة جديدة داخل المجلد</span>
+          <span class="text-[var(--accent)]">ترتيب تلقائي حسب الأولوية</span>
+        </div>
+        <textarea id="noteInput" rows="2" placeholder="اكتب الملاحظة هنا..." class="w-full bg-[#0d1520] border border-slate-600/60 rounded-xl px-3.5 py-2.5 text-sm text-white placeholder:text-slate-400 resize-y"></textarea>
+
+        <div class="flex items-center gap-2">
+          <select id="prioritySelect" class="bg-[#0d1520] border border-slate-600/60 rounded-xl px-3 py-2.5 text-xs font-bold text-white">
+            <option value="urgent">عاجلة</option>
+            <option value="semi">شبه عاجلة</option>
+            <option value="normal" selected>عادي</option>
+          </select>
+          <button id="btnSaveNote" type="button" class="flex-1 bg-[var(--accent)] hover:opacity-90 text-black font-extrabold py-2.5 rounded-xl text-sm transition">
+            حفظ الملاحظة
+          </button>
+          <button id="btnCancelNote" type="button" class="bg-[#0d1520] border border-slate-600/60 text-slate-300 font-bold px-3.5 py-2.5 rounded-xl text-xs">
+            إلغاء
+          </button>
+        </div>
+      </div>
+
+      <!-- قائمة ملاحظات المجلد النشطة -->
+      <div id="itemsList" class="space-y-2.5"></div>
+    </section>
+
+    <!-- الشاشة الثالثة: مجلد المنجز الخاص بالمجلد الحالي -->
+    <section id="doneDetailView" class="hidden space-y-4">
+      <header class="flex items-center justify-between gap-2 pb-4 border-b border-blue-500/40 bg-[#101a29] rounded-2xl px-3.5 py-3">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <button id="btnBackToFolder" type="button" class="bg-[#0b111a] border border-slate-600/60 text-white text-xs font-bold px-3 py-2 rounded-xl hover:bg-slate-800 shrink-0">
+            ← المجلد
+          </button>
+          <h1 id="doneFolderTitle" class="text-lg sm:text-xl font-extrabold text-blue-300 truncate">المنجز</h1>
+        </div>
+        <span id="doneTotalLabel" class="text-xs font-bold text-slate-300 shrink-0">0 منجز</span>
+      </header>
+
+      <div id="doneItemsList" class="space-y-2.5"></div>
+    </section>
+
+    <!-- نافذة تعديل المجلد (الاسم + اللون + الإيموجي) -->
+    <div id="editFolderModal" class="hidden fixed inset-0 bg-black/75 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+      <div class="w-full max-w-sm bg-[var(--surface)] border border-[var(--border)] rounded-2xl p-5 space-y-4 shadow-2xl">
+        <h2 class="text-base font-extrabold text-white text-center">تعديل المجلد</h2>
+
+        <div class="space-y-1.5">
+          <label for="editFolderName" class="block text-xs font-bold text-[var(--muted)]">اسم المجلد</label>
+          <input id="editFolderName" type="text" placeholder="اسم المجلد..." class="w-full bg-[var(--bg)] border border-[var(--border)] rounded-xl px-3.5 py-2.5 text-sm font-bold text-white" />
+        </div>
+
+        <div class="space-y-1.5">
+          <div class="text-xs font-bold text-[var(--muted)]">الإيموجي</div>
+          <div id="emojiPicker" class="grid grid-cols-6 gap-2"></div>
+        </div>
+
+        <div class="space-y-1.5">
+          <div class="text-xs font-bold text-[var(--muted)]">اللون</div>
+          <div id="colorPicker" class="flex flex-wrap gap-2.5 justify-center"></div>
+        </div>
+
+        <div class="flex gap-2 pt-1">
+          <button id="btnSaveFolderEdit" type="button" class="flex-1 bg-[var(--accent)] text-black font-extrabold text-xs py-2.5 rounded-xl">حفظ التعديل</button>
+          <button id="btnCancelFolderEdit" type="button" class="flex-1 bg-[var(--surface-2)] text-[var(--muted)] font-bold text-xs py-2.5 rounded-xl">إلغاء</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- نافذة تعديل الملاحظة (النص + الأولوية) -->
+    <div id="editNoteModal" class="hidden fixed inset-0 bg-black/75 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+      <div class="w-full max-w-sm bg-[var(--surface)] border border-[var(--border)] rounded-2xl p-5 space-y-4 shadow-2xl">
+        <h2 class="text-base font-extrabold text-white text-center">تعديل الملاحظة</h2>
+
+        <div class="space-y-1.5">
+          <label for="editNoteText" class="block text-xs font-bold text-[var(--muted)]">نص الملاحظة</label>
+          <textarea id="editNoteText" rows="4" placeholder="اكتب الملاحظة هنا..." class="w-full bg-[var(--bg)] border border-[var(--border)] rounded-xl px-3.5 py-2.5 text-sm font-bold text-white resize-y wrap-anywhere"></textarea>
+        </div>
+
+        <div class="space-y-1.5">
+          <label for="editNotePriority" class="block text-xs font-bold text-[var(--muted)]">الأولوية</label>
+          <select id="editNotePriority" class="w-full bg-[var(--bg)] border border-[var(--border)] rounded-xl px-3 py-2.5 text-xs font-bold text-white">
+            <option value="urgent">عاجلة</option>
+            <option value="semi">شبه عاجلة</option>
+            <option value="normal">عادي</option>
+          </select>
+        </div>
+
+        <div class="flex gap-2 pt-1">
+          <button id="btnSaveNoteEdit" type="button" class="flex-1 bg-[var(--accent)] text-black font-extrabold text-xs py-2.5 rounded-xl">حفظ التعديل</button>
+          <button id="btnCancelNoteEdit" type="button" class="flex-1 bg-[var(--surface-2)] text-[var(--muted)] font-bold text-xs py-2.5 rounded-xl">إلغاء</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- نافذة التأكيد المخصصة (للحذف وتم الإنجاز وإعادة للمجلد) -->
+    <div id="confirmModal" class="hidden fixed inset-0 bg-black/75 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+      <div class="w-full max-w-xs bg-[var(--surface)] border border-[var(--border)] rounded-2xl p-5 space-y-4 text-center shadow-2xl">
+        <h2 id="confirmTitle" class="text-base font-extrabold text-white">تأكيد</h2>
+        <p id="confirmMessage" class="text-xs font-bold text-[var(--muted)] leading-relaxed"></p>
+        <div class="flex gap-2">
+          <button id="btnConfirmYes" type="button" class="flex-1 font-extrabold text-xs py-2.5 rounded-xl text-white">نعم</button>
+          <button id="btnConfirmNo" type="button" class="flex-1 bg-[var(--surface-2)] text-[var(--muted)] font-bold text-xs py-2.5 rounded-xl">إلغاء</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- رسالة تأكيد هادئة -->
+    <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-[var(--surface-2)] border border-[var(--border)] text-white px-5 py-2 rounded-full text-xs font-bold opacity-0 pointer-events-none transition-opacity duration-200 z-40">
+      تم
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const NOTES_KEY = "minimal_notes_items_v3";
+      const FOLDERS_KEY = "minimal_notes_folders_v3";
+      const FOLDERS_META_KEY = "minimal_notes_folders_meta_v1";
+      const CLOUD_DOC_ID = "notes_organizer_v1";
+      const FIREBASE_CONFIG = {
+        apiKey: "AIzaSyDVvSMo8OMtz61wb4-STJ5di9sVGxUGnXY",
+        authDomain: "amir-salah-280c2.firebaseapp.com",
+        projectId: "amir-salah-280c2",
+        storageBucket: "amir-salah-280c2.firebasestorage.app",
+        messagingSenderId: "310957078486",
+        appId: "1:310957078486:web:f1b6d105e4b9a516d89677"
+      };
+
+      const FOLDER_COLORS = ["#d4a359", "#3b82f6", "#10b981", "#f43f5e", "#a855f7", "#f97316", "#06b6d4", "#eab308"];
+      const FOLDER_EMOJIS = [
+        "👤", "✅", "🏠", "🎯",
+        "💡", "✨", "🧠", "📝",
+        "💼", "🚀", "📈", "📋",
+        "🗂️", "⏰", "📌", "📁"
+      ];
+
+      let folders = loadJSON(FOLDERS_KEY, []);
+      let folderMeta = loadObject(FOLDERS_META_KEY, {});
+      let items = loadJSON(NOTES_KEY, []);
+      let activeFolder = null;
+      let editingFolderName = null;
+      let editingNoteId = null;
+      let openMenuKey = null;
+      let editSelectedColor = FOLDER_COLORS[0];
+      let editSelectedEmoji = FOLDER_EMOJIS[0];
+
+      let toastTimer = null;
+      let confirmAction = null;
+      let audioCtx = null;
+      let cloudDb = null;
+      let unsubscribeCloud = null;
+      let applyingRemote = false;
+
+      const foldersView = document.getElementById("foldersView");
+      const folderDetailView = document.getElementById("folderDetailView");
+      const doneDetailView = document.getElementById("doneDetailView");
+      const syncDot = document.getElementById("syncDot");
+      const syncStatus = document.getElementById("syncStatus");
+      const toastEl = document.getElementById("toast");
+      const folderHeader = document.getElementById("folderHeader");
+      const newFolderBox = document.getElementById("newFolderBox");
+      const newFolderInput = document.getElementById("newFolderInput");
+      const foldersList = document.getElementById("foldersList");
+      const activeFolderEmoji = document.getElementById("activeFolderEmoji");
+      const activeFolderTitle = document.getElementById("activeFolderTitle");
+      const doneFolderTitle = document.getElementById("doneFolderTitle");
+      const doneCountBadge = document.getElementById("doneCountBadge");
+      const doneTotalLabel = document.getElementById("doneTotalLabel");
+      const noteComposerBox = document.getElementById("noteComposerBox");
+      const noteInput = document.getElementById("noteInput");
+      const prioritySelect = document.getElementById("prioritySelect");
+      const itemsList = document.getElementById("itemsList");
+      const doneItemsList = document.getElementById("doneItemsList");
+
+      const editFolderModal = document.getElementById("editFolderModal");
+      const editFolderName = document.getElementById("editFolderName");
+      const emojiPicker = document.getElementById("emojiPicker");
+      const colorPicker = document.getElementById("colorPicker");
+
+      const editNoteModal = document.getElementById("editNoteModal");
+      const editNoteText = document.getElementById("editNoteText");
+      const editNotePriority = document.getElementById("editNotePriority");
+
+      const confirmModal = document.getElementById("confirmModal");
+      const confirmTitle = document.getElementById("confirmTitle");
+      const confirmMessage = document.getElementById("confirmMessage");
+      const btnConfirmYes = document.getElementById("btnConfirmYes");
+      const btnConfirmNo = document.getElementById("btnConfirmNo");
+
+      function esc(str) {
+        return String(str ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function loadJSON(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed)) return parsed;
+          }
+        } catch (_) {}
+        return fallback;
+      }
+
+      function loadObject(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) return parsed;
+          }
+        } catch (_) {}
+        return fallback;
+      }
+
+      function saveJSON(key, data) {
+        try { localStorage.setItem(key, JSON.stringify(data)); } catch (_) {}
+      }
+
+      function getMeta(name) {
+        const m = folderMeta[name];
+        return {
+          color: (m && m.color) ? m.color : "#d4a359",
+          emoji: (m && m.emoji) ? m.emoji : "📁"
+        };
+      }
+
+      function setSyncUI(online, label) {
+        if (syncDot) {
+          syncDot.className = "w-2 h-2 rounded-full " + (online ? "bg-emerald-400" : "bg-amber-400");
+        }
+        if (syncStatus) {
+          syncStatus.textContent = label || (online ? "سحابي" : "محلي");
+        }
+      }
+
+      function persistState() {
+        saveJSON(FOLDERS_KEY, folders);
+        saveJSON(FOLDERS_META_KEY, folderMeta);
+        saveJSON(NOTES_KEY, items);
+        if (cloudDb && !applyingRemote) {
+          cloudDb.collection("notes_app").doc(CLOUD_DOC_ID).set({
+            folders,
+            folderMeta,
+            items,
+            updatedAt: Date.now()
+          }).then(() => setSyncUI(true, "سحابي • محفوظ")).catch(() => setSyncUI(false, "محلي"));
+        }
+      }
+
+      function loadScriptOnce(src) {
+        return new Promise((resolve, reject) => {
+          const existing = document.querySelector(`script[src="${src}"]`);
+          if (existing) return resolve();
+          const s = document.createElement("script");
+          s.src = src;
+          s.async = true;
+          s.onload = resolve;
+          s.onerror = reject;
+          document.head.appendChild(s);
+        });
+      }
+
+      function initCloudSync() {
+        if (!navigator.onLine) {
+          setSyncUI(false, "محلي");
+          return;
+        }
+        setSyncUI(false, "جاري الربط...");
+        loadScriptOnce("https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js")
+          .then(() => loadScriptOnce("https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"))
+          .then(() => {
+            if (!window.firebase.apps.length) {
+              window.firebase.initializeApp(FIREBASE_CONFIG);
+            }
+            cloudDb = window.firebase.firestore();
+            setSyncUI(true, "سحابي");
+
+            if (typeof unsubscribeCloud === "function") unsubscribeCloud();
+            unsubscribeCloud = cloudDb.collection("notes_app").doc(CLOUD_DOC_ID)
+              .onSnapshot((snap) => {
+                if (!snap || !snap.exists) {
+                  persistState();
+                  return;
+                }
+                const data = snap.data() || {};
+                const remoteFolders = Array.isArray(data.folders) ? data.folders : [];
+                const remoteMeta = (data.folderMeta && typeof data.folderMeta === "object") ? data.folderMeta : {};
+                const remoteItems = Array.isArray(data.items) ? data.items : [];
+                const changed =
+                  JSON.stringify(remoteFolders) !== JSON.stringify(folders) ||
+                  JSON.stringify(remoteMeta) !== JSON.stringify(folderMeta) ||
+                  JSON.stringify(remoteItems) !== JSON.stringify(items);
+
+                if (changed) {
+                  applyingRemote = true;
+                  folders = remoteFolders;
+                  folderMeta = remoteMeta;
+                  items = remoteItems;
+                  saveJSON(FOLDERS_KEY, folders);
+                  saveJSON(FOLDERS_META_KEY, folderMeta);
+                  saveJSON(NOTES_KEY, items);
+                  if (activeFolder && !folders.includes(activeFolder)) {
+                    backToFolders();
+                  } else if (!doneDetailView.classList.contains("hidden")) {
+                    renderDoneNotes();
+                  } else if (!folderDetailView.classList.contains("hidden")) {
+                    applyActiveFolderHeader();
+                    renderFolderNotes();
+                  } else {
+                    renderFolders();
+                  }
+                  applyingRemote = false;
+                }
+              }, () => setSyncUI(false, "محلي"));
+          })
+          .catch(() => setSyncUI(false, "محلي"));
+      }
+
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.remove("opacity-0");
+        toastEl.classList.add("opacity-100");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove("opacity-100");
+          toastEl.classList.add("opacity-0");
+        }, 1800);
+      }
+
+      function playCompleteSound() {
+        try {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (!Ctx) return;
+          if (!audioCtx) audioCtx = new Ctx();
+          if (audioCtx.state === "suspended") audioCtx.resume();
+
+          const now = audioCtx.currentTime;
+          const notes = [587.33, 880];
+          notes.forEach((freq, i) => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = "sine";
+            osc.frequency.setValueAtTime(freq, now + i * 0.08);
+            gain.gain.setValueAtTime(0.001, now + i * 0.08);
+            gain.gain.exponentialRampToValueAtTime(0.14, now + i * 0.08 + 0.02);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.08 + 0.24);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(now + i * 0.08);
+            osc.stop(now + i * 0.08 + 0.26);
+          });
+        } catch (_) {}
+      }
+
+      function openConfirm({ title, message, confirmText, confirmClass, onConfirm }) {
+        confirmTitle.textContent = title;
+        confirmMessage.textContent = message;
+        btnConfirmYes.textContent = confirmText || "تأكيد";
+        btnConfirmYes.className = "flex-1 font-extrabold text-xs py-2.5 rounded-xl " + (confirmClass || "bg-red-600 text-white");
+        confirmAction = onConfirm;
+        confirmModal.classList.remove("hidden");
+      }
+
+      function closeConfirm() {
+        confirmModal.classList.add("hidden");
+        confirmAction = null;
+      }
+
+      btnConfirmYes.addEventListener("click", () => {
+        const fn = confirmAction;
+        closeConfirm();
+        if (typeof fn === "function") fn();
+      });
+      btnConfirmNo.addEventListener("click", closeConfirm);
+      confirmModal.addEventListener("click", (e) => {
+        if (e.target === confirmModal) closeConfirm();
+      });
+
+      function renderPickers() {
+        emojiPicker.innerHTML = FOLDER_EMOJIS.map((em) => `
+          <button type="button" data-emoji="${em}" class="emoji-btn ${editSelectedEmoji === em ? "active" : ""} h-10 rounded-xl bg-[var(--bg)] border border-[var(--border)] text-lg flex items-center justify-center transition">
+            ${em}
+          </button>
+        `).join("");
+
+        colorPicker.innerHTML = FOLDER_COLORS.map((col) => `
+          <button type="button" data-color="${col}" class="color-swatch ${editSelectedColor === col ? "active" : ""} w-8 h-8 rounded-full transition" style="background:${col};"></button>
+        `).join("");
+      }
+
+      function openEditFolderModal(name) {
+        const m = getMeta(name);
+        editingFolderName = name;
+        editFolderName.value = name;
+        editSelectedColor = m.color;
+        editSelectedEmoji = m.emoji;
+        renderPickers();
+        editFolderModal.classList.remove("hidden");
+      }
+
+      function closeEditFolderModal() {
+        editFolderModal.classList.add("hidden");
+        editingFolderName = null;
+      }
+
+      emojiPicker.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-emoji]");
+        if (!btn) return;
+        editSelectedEmoji = btn.dataset.emoji;
+        renderPickers();
+      });
+
+      colorPicker.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-color]");
+        if (!btn) return;
+        editSelectedColor = btn.dataset.color;
+        renderPickers();
+      });
+
+      document.getElementById("btnCancelFolderEdit").addEventListener("click", closeEditFolderModal);
+      editFolderModal.addEventListener("click", (e) => {
+        if (e.target === editFolderModal) closeEditFolderModal();
+      });
+
+      function openEditNoteModal(noteId) {
+        const note = items.find((it) => it.id === noteId);
+        if (!note) return;
+        editingNoteId = noteId;
+        editNoteText.value = note.text;
+        editNotePriority.value = note.priority || "normal";
+        editNoteModal.classList.remove("hidden");
+        setTimeout(() => editNoteText.focus(), 50);
+      }
+
+      function closeEditNoteModal() {
+        editNoteModal.classList.add("hidden");
+        editingNoteId = null;
+      }
+
+      document.getElementById("btnCancelNoteEdit").addEventListener("click", closeEditNoteModal);
+      editNoteModal.addEventListener("click", (e) => {
+        if (e.target === editNoteModal) closeEditNoteModal();
+      });
+
+      document.getElementById("btnSaveNoteEdit").addEventListener("click", () => {
+        if (!editingNoteId) return;
+        const newText = editNoteText.value.trim();
+        if (!newText) {
+          editNoteText.focus();
+          showToast("اكتب نص الملاحظة");
+          return;
+        }
+        const idx = items.findIndex((it) => it.id === editingNoteId);
+        if (idx !== -1) {
+          items[idx].text = newText;
+          items[idx].priority = editNotePriority.value || "normal";
+          persistState();
+          if (!doneDetailView.classList.contains("hidden")) {
+            renderDoneNotes();
+          } else {
+            renderFolderNotes();
+          }
+          showToast("تم تعديل الملاحظة");
+        }
+        closeEditNoteModal();
+      });
+
+      document.addEventListener("click", (e) => {
+        if (openMenuKey && !e.target.closest("[data-menu-wrap]")) {
+          openMenuKey = null;
+          document.querySelectorAll("[data-menu-panel]").forEach((el) => el.classList.add("hidden"));
+        }
+      });
+
+      function priorityMeta(priority) {
+        if (priority === "urgent") {
+          return { label: "عاجلة", rank: 0, colorClass: "text-red-400", dotClass: "bg-red-500" };
+        }
+        if (priority === "semi") {
+          return { label: "شبه عاجلة", rank: 1, colorClass: "text-amber-400", dotClass: "bg-amber-400" };
+        }
+        return { label: "عادي", rank: 2, colorClass: "text-emerald-400", dotClass: "bg-emerald-400" };
+      }
+
+      function applyActiveFolderHeader() {
+        if (!activeFolder) return;
+        const m = getMeta(activeFolder);
+        activeFolderTitle.textContent = activeFolder;
+        activeFolderEmoji.textContent = m.emoji;
+        folderHeader.style.borderBottomColor = m.color;
+      }
+
+      function renderFolders() {
+        const activeCounts = {};
+        items.forEach((it) => {
+          if (!it.done) activeCounts[it.folder] = (activeCounts[it.folder] || 0) + 1;
+        });
+
+        if (!folders.length) {
+          foldersList.innerHTML = `
+            <div class="bg-[var(--surface)] border border-[var(--border)] rounded-2xl p-8 text-center text-xs font-bold text-[var(--muted)]">
+              لا توجد مجلدات بعد — اضغط <strong>+ مجلد جديد</strong> للبدء.
+            </div>
+          `;
+          return;
+        }
+
+        foldersList.innerHTML = folders.map((name, idx) => {
+          const m = getMeta(name);
+          const menuKey = `folder-${idx}`;
+          const isOpen = openMenuKey === menuKey;
+          return `
+            <div class="relative flex items-start gap-2 bg-[var(--surface)] border border-[var(--border)] border-r-4 rounded-2xl p-3.5 transition" style="border-right-color:${esc(m.color)};">
+              <button type="button" data-open-folder="${esc(name)}" class="flex-1 flex items-start justify-between gap-2 text-right min-w-0">
+                <span class="flex items-start gap-2.5 min-w-0 flex-1">
+                  <span class="text-lg shrink-0 mt-0.5">${esc(m.emoji)}</span>
+                  <span class="text-sm font-extrabold text-white leading-snug wrap-anywhere">${esc(name)}</span>
+                </span>
+                <span class="text-xs font-bold text-[var(--muted)] shrink-0 mt-0.5 px-1.5 py-0.5 rounded-lg bg-[var(--bg)] border border-[var(--border)]">${activeCounts[name] || 0}</span>
+              </button>
+              <div class="relative shrink-0" data-menu-wrap>
+                <button type="button" data-toggle-menu="${menuKey}" aria-label="خيارات المجلد" class="w-8 h-8 rounded-xl bg-[var(--bg)] border border-[var(--border)] text-[var(--muted)] hover:text-white flex items-center justify-center text-lg font-black leading-none">
+                  ⋮
+                </button>
+                <div data-menu-panel="${menuKey}" class="${isOpen ? "" : "hidden"} absolute left-0 top-9 z-30 min-w-[115px] bg-[#1e1e22] border border-[var(--border)] rounded-xl shadow-2xl overflow-hidden">
+                  <button type="button" data-edit-folder="${esc(name)}" class="w-full text-right px-3.5 py-2.5 text-xs font-extrabold text-[var(--accent)] hover:bg-white/5 border-b border-[var(--border)]">
+                    تعديل
+                  </button>
+                  <button type="button" data-del-folder="${esc(name)}" class="w-full text-right px-3.5 py-2.5 text-xs font-extrabold text-red-400 hover:bg-white/5">
+                    حذف
+                  </button>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join("");
+      }
+
+      function renderFolderNotes() {
+        const list = items
+          .filter((it) => it.folder === activeFolder && !it.done)
+          .sort((a, b) => priorityMeta(a.priority).rank - priorityMeta(b.priority).rank);
+
+        const doneCount = items.filter((it) => it.folder === activeFolder && it.done).length;
+        doneCountBadge.textContent = doneCount;
+
+        if (!list.length) {
+          itemsList.innerHTML = `
+            <div class="bg-[#142030] border border-slate-600/40 rounded-2xl p-8 text-center text-xs font-bold text-slate-400">
+              لا توجد ملاحظات في هذا المجلد بعد.
+            </div>
+          `;
+          return;
+        }
+
+        itemsList.innerHTML = list.map((item) => {
+          const p = priorityMeta(item.priority);
+          const menuKey = `note-${item.id}`;
+          const isOpen = openMenuKey === menuKey;
+          return `
+            <article class="relative bg-[#142030] border border-slate-600/50 rounded-2xl p-4 transition">
+              <div class="flex items-center justify-between gap-2 mb-2 text-xs font-extrabold">
+                <span class="inline-flex items-center gap-1.5 ${p.colorClass}">
+                  <span class="w-2 h-2 rounded-full ${p.dotClass}"></span>
+                  ${p.label}
+                </span>
+                <div class="flex items-center gap-2 shrink-0" data-menu-wrap>
+                  <span class="text-[11px] font-bold text-slate-400">${esc(item.createdAt)}</span>
+                  <button type="button" data-toggle-menu="${esc(menuKey)}" aria-label="خيارات الملاحظة" class="w-7 h-7 rounded-lg bg-[#0d1520] border border-slate-600/60 text-slate-300 hover:text-white flex items-center justify-center text-base font-black leading-none">
+                    ⋮
+                  </button>
+                  <div data-menu-panel="${esc(menuKey)}" class="${isOpen ? "" : "hidden"} absolute left-3 top-11 z-30 min-w-[115px] bg-[#182638] border border-slate-600/70 rounded-xl shadow-2xl overflow-hidden">
+                    <button type="button" data-action="edit" data-id="${esc(item.id)}" class="w-full text-right px-3.5 py-2.5 text-xs font-extrabold text-[var(--accent)] hover:bg-white/5 border-b border-slate-700/70">
+                      تعديل
+                    </button>
+                    <button type="button" data-action="delete" data-id="${esc(item.id)}" class="w-full text-right px-3.5 py-2.5 text-xs font-extrabold text-red-400 hover:bg-white/5">
+                      حذف
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <p class="text-sm font-bold text-white leading-relaxed whitespace-pre-line wrap-anywhere mb-3">${esc(item.text)}</p>
+
+              <div class="flex items-center pt-2.5 border-t border-slate-700/70 text-xs font-extrabold">
+                <button type="button" data-action="complete" data-id="${esc(item.id)}" class="text-blue-400 hover:text-blue-300">
+                  تم الإنجاز
+                </button>
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+
+      function renderDoneNotes() {
+        const list = items.filter((it) => it.folder === activeFolder && it.done);
+        doneTotalLabel.textContent = `${list.length} منجز`;
+
+        if (!list.length) {
+          doneItemsList.innerHTML = `
+            <div class="bg-[#101a29] border border-slate-700/60 rounded-2xl p-8 text-center text-xs font-bold text-slate-400">
+              لا توجد مهام منجزة في هذا المجلد بعد.
+            </div>
+          `;
+          return;
+        }
+
+        doneItemsList.innerHTML = list.map((item) => `
+          <article class="bg-[#101a29] border border-slate-700/60 rounded-2xl p-4 opacity-85">
+            <div class="flex items-center justify-between gap-2 mb-2 text-xs font-bold">
+              <span class="text-blue-400">منجز</span>
+              <span class="text-[11px] text-slate-400">${esc(item.completedAt || item.createdAt)}</span>
+            </div>
+
+            <p class="text-sm font-bold text-slate-200 leading-relaxed whitespace-pre-line wrap-anywhere mb-3">${esc(item.text)}</p>
+
+            <div class="flex items-center gap-4 pt-2.5 border-t border-slate-800 text-xs font-bold">
+              <button type="button" data-action="restore" data-id="${esc(item.id)}" class="text-[var(--accent)] hover:opacity-80">
+                إعادة للمجلد
+              </button>
+              <button type="button" data-action="delete" data-id="${esc(item.id)}" class="text-slate-400 hover:text-red-400 mr-auto">
+                حذف
+              </button>
+            </div>
+          </article>
+        `).join("");
+      }
+
+      function openFolder(name) {
+        activeFolder = name;
+        openMenuKey = null;
+        document.body.classList.add("editor-mode");
+        foldersView.classList.add("hidden");
+        doneDetailView.classList.add("hidden");
+        folderDetailView.classList.remove("hidden");
+        noteComposerBox.classList.add("hidden");
+        applyActiveFolderHeader();
+        renderFolderNotes();
+      }
+
+      function backToFolders() {
+        activeFolder = null;
+        openMenuKey = null;
+        document.body.classList.remove("editor-mode");
+        folderDetailView.classList.add("hidden");
+        doneDetailView.classList.add("hidden");
+        foldersView.classList.remove("hidden");
+        renderFolders();
+      }
+
+      function openDoneView() {
+        if (!activeFolder) return;
+        openMenuKey = null;
+        folderDetailView.classList.add("hidden");
+        doneDetailView.classList.remove("hidden");
+        doneFolderTitle.textContent = `المنجز — ${activeFolder}`;
+        renderDoneNotes();
+      }
+
+      function backToFolder() {
+        openMenuKey = null;
+        doneDetailView.classList.add("hidden");
+        folderDetailView.classList.remove("hidden");
+        applyActiveFolderHeader();
+        renderFolderNotes();
+      }
+
+      function addFolderFromInput() {
+        const name = newFolderInput.value.trim();
+        if (!name) {
+          newFolderInput.focus();
+          return;
+        }
+        if (folders.includes(name)) {
+          showToast("المجلد موجود بالفعل");
+          return;
+        }
+        folders.unshift(name);
+        folderMeta[name] = { color: "#d4a359", emoji: "📁" };
+        persistState();
+        newFolderInput.value = "";
+        newFolderBox.classList.add("hidden");
+        renderFolders();
+        showToast("تمت إضافة المجلد");
+      }
+
+      document.getElementById("btnToggleNewFolder").addEventListener("click", () => {
+        const isHidden = newFolderBox.classList.toggle("hidden");
+        if (!isHidden) newFolderInput.focus();
+      });
+
+      document.getElementById("btnCancelFolder").addEventListener("click", () => {
+        newFolderInput.value = "";
+        newFolderBox.classList.add("hidden");
+      });
+
+      document.getElementById("btnAddFolder").addEventListener("click", addFolderFromInput);
+      newFolderInput.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          addFolderFromInput();
+        }
+      });
+
+      document.getElementById("btnSaveFolderEdit").addEventListener("click", () => {
+        if (!editingFolderName) return;
+        const oldName = editingFolderName;
+        const newName = editFolderName.value.trim();
+        if (!newName) {
+          editFolderName.focus();
+          showToast("اكتب اسم المجلد");
+          return;
+        }
+        if (newName !== oldName && folders.includes(newName)) {
+          showToast("يوجد مجلد آخر بهذا الاسم");
+          return;
+        }
+
+        const idx = folders.indexOf(oldName);
+        if (idx !== -1) folders[idx] = newName;
+        if (newName !== oldName) {
+          delete folderMeta[oldName];
+          items.forEach((it) => {
+            if (it.folder === oldName) it.folder = newName;
+          });
+          if (activeFolder === oldName) activeFolder = newName;
+        }
+        folderMeta[newName] = { color: editSelectedColor, emoji: editSelectedEmoji };
+        persistState();
+        closeEditFolderModal();
+        renderFolders();
+        if (activeFolder === newName) applyActiveFolderHeader();
+        showToast("تم تعديل المجلد");
+      });
+
+      foldersList.addEventListener("click", (e) => {
+        const menuBtn = e.target.closest("[data-toggle-menu]");
+        if (menuBtn) {
+          const key = menuBtn.dataset.toggleMenu;
+          openMenuKey = openMenuKey === key ? null : key;
+          renderFolders();
+          return;
+        }
+        const openBtn = e.target.closest("[data-open-folder]");
+        if (openBtn) {
+          openMenuKey = null;
+          openFolder(openBtn.dataset.openFolder);
+          return;
+        }
+        const editBtn = e.target.closest("[data-edit-folder]");
+        if (editBtn) {
+          openMenuKey = null;
+          renderFolders();
+          openEditFolderModal(editBtn.dataset.editFolder);
+          return;
+        }
+        const delBtn = e.target.closest("[data-del-folder]");
+        if (delBtn) {
+          const name = delBtn.dataset.delFolder;
+          openMenuKey = null;
+          renderFolders();
+          openConfirm({
+            title: "حذف المجلد",
+            message: `هل أنت متأكد من حذف مجلد "${name}" وجميع الملاحظات التي بداخله؟`,
+            confirmText: "حذف",
+            confirmClass: "bg-red-600 text-white",
+            onConfirm: () => {
+              folders = folders.filter((f) => f !== name);
+              delete folderMeta[name];
+              items = items.filter((it) => it.folder !== name);
+              persistState();
+              renderFolders();
+              showToast("تم حذف المجلد");
+            }
+          });
+        }
+      });
+
+      document.getElementById("btnBackToFolders").addEventListener("click", backToFolders);
+      document.getElementById("btnOpenDoneView").addEventListener("click", openDoneView);
+      document.getElementById("btnBackToFolder").addEventListener("click", backToFolder);
+
+      document.getElementById("btnToggleNoteBox").addEventListener("click", () => {
+        const isHidden = noteComposerBox.classList.toggle("hidden");
+        if (!isHidden) noteInput.focus();
+      });
+
+      document.getElementById("btnCancelNote").addEventListener("click", () => {
+        noteInput.value = "";
+        noteComposerBox.classList.add("hidden");
+      });
+
+      document.getElementById("btnSaveNote").addEventListener("click", () => {
+        const text = noteInput.value.trim();
+        if (!text || !activeFolder) {
+          noteInput.focus();
+          return;
+        }
+        items.unshift({
+          id: `${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+          folder: activeFolder,
+          text,
+          priority: prioritySelect.value || "normal",
+          done: false,
+          createdAt: new Date().toLocaleDateString("ar-EG")
+        });
+        persistState();
+        noteInput.value = "";
+        noteComposerBox.classList.add("hidden");
+        renderFolderNotes();
+        showToast("تمت الإضافة للمجلد");
+      });
+
+      function handleNoteAction(e) {
+        const menuBtn = e.target.closest("[data-toggle-menu]");
+        if (menuBtn) {
+          const key = menuBtn.dataset.toggleMenu;
+          openMenuKey = openMenuKey === key ? null : key;
+          renderFolderNotes();
+          return;
+        }
+        const btn = e.target.closest("[data-action]");
+        if (!btn) return;
+        const id = btn.dataset.id;
+        const action = btn.dataset.action;
+        const idx = items.findIndex((x) => x.id === id);
+        if (idx === -1) return;
+
+        openMenuKey = null;
+
+        if (action === "edit") {
+          renderFolderNotes();
+          openEditNoteModal(id);
+        } else if (action === "complete") {
+          openConfirm({
+            title: "تأكيد الإنجاز",
+            message: "هل أنجزت هذه الملاحظة وتريد نقلها إلى مجلد المنجز؟",
+            confirmText: "تم الإنجاز",
+            confirmClass: "bg-blue-600 text-white",
+            onConfirm: () => {
+              items[idx].done = true;
+              items[idx].completedAt = new Date().toLocaleDateString("ar-EG");
+              persistState();
+              playCompleteSound();
+              renderFolderNotes();
+              showToast("تم النقل إلى المنجز");
+            }
+          });
+        } else if (action === "restore") {
+          openConfirm({
+            title: "تأكيد الإعادة",
+            message: "هل تريد إعادة هذه الملاحظة إلى المجلد النشط؟",
+            confirmText: "إعادة للمجلد",
+            confirmClass: "bg-amber-500 text-black",
+            onConfirm: () => {
+              items[idx].done = false;
+              persistState();
+              renderDoneNotes();
+              showToast("تمت الإعادة إلى المجلد");
+            }
+          });
+        } else if (action === "delete") {
+          openConfirm({
+            title: "تأكيد الحذف",
+            message: "هل أنت متأكد من حذف هذه الملاحظة؟",
+            confirmText: "حذف",
+            confirmClass: "bg-red-600 text-white",
+            onConfirm: () => {
+              items.splice(idx, 1);
+              persistState();
+              renderFolderNotes();
+              renderDoneNotes();
+              showToast("تم حذف الملاحظة");
+            }
+          });
+        }
+      }
+
+      itemsList.addEventListener("click", handleNoteAction);
+      doneItemsList.addEventListener("click", handleNoteAction);
+
+      renderFolders();
+      initCloudSync();
+      window.addEventListener("online", initCloudSync);
+    })();
+  </script>
+</body>
+</html>
